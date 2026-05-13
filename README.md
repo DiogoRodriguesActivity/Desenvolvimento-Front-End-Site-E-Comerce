@@ -1,6 +1,7 @@
 # Desenvolvimento-Front-End-Site-E-Comerce
 Site desenvolvido no laboratorio PUC
 
+Fluxo do Sistema
 1. Página abre
 
 ↓
