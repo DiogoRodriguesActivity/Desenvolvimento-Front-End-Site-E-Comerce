@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mini Ecommerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Mini Ecommerce</h1>
+
+
+  <div class="controls">
+    <input 
+      type="text" 
+      id="search" 
+      placeholder="Buscar produto..."
+    />
+
+    <select id="category">
+      <option value="all">Todas</option>
+      <option value="eletronicos">Eletrônicos</option>
+      <option value="roupas">Roupas</option>
+      <option value="livros">Livros</option>
+    </select>
+
+    <button id="btnRender">Renderizar</button>
+  </div>
+
+
+  <div id="product-list">
+
+  </div>
+
+
+  <div id="product-detail">
+    <h2>Detalhes do Produto</h2>
+    <p>Selecione um produto para visualizar os detalhes.</p>
+  </div>
+
+ <script src="script.js"></script>
+</body>
+</html>
